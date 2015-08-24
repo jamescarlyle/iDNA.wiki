@@ -1,0 +1,48 @@
+Overview:
+Blockchain biometric-based identity solution. Fully decentralised registry operating independently of governmental identity systems, facilitating secured, low-cost identity registration and management, via widely available mobile technologies.  Permissionless, and optional identity system.
+
+Identity as a base-layer:
+iDNA recognises identity as a unique, permanent and verifiable characteristic which sits at the centre of a wider ecosystem of recognition for legal entities, be they human, animal, object or organisation. Furthermore, identities should have a one-to-one relation, i.e. no individual can claim more than a single identity.  Identity can be compared to a tag or reference number that does not convey any judgement, such as a barcode or social security number. This is different and functions at a lower level than attributes or reputation.  Examples of attributes built upon an identity are nationality, name, or job title; attributes can be used to classify an identified entity into groups.  Reputation, is generally one layer above an attribute/identity system and may consist of subjective attributes such as credit score, social standing, etc...
+
+Building a decentralised identity system:
+In order to create a decentralised identity issuance system, which does not benefit from governments verifying identities, it is necessary to triangulate an identity based upon a sample of readily attainable and constant biometric factors.  In iDNA, we term an individuals biometric data as an identityLocker.  identityLocker data is used to initiate an identity, verify 'ownership' of an identity and is regularly updated to ensure verification and strength of the identity against fraud.
+
+identityLocker data points:
+Biometric information should be easily obtainable using standard, unmodified tools.  We assume that this should be able to be logged, tracked, and verified on a widely available smartphone, such as an iPhone 6 or Samsung S5.
+Possible biometric identityLocker data points include:
+- Facial photographs - processed through a standard, open-source, facial recognition algorithm.  The outputs of the facial recognition forming the identityLocker data.
+- Finger prints - processed by onboard finger print scanner. The outputs of the algorithm forming the identityLocker data.
+- Voice signature - reciting a standard text, processing the information through a voice recognition algorithm.
+- Signature - basic signatures on smartphone touch screens
+- Date of birth - user input date of birth credentials
+- Location - geo-coordinates gathered during data logging process.
+- Time/date - system time/date gathered during data logging process.
+- Heartbeat signature - ECG analysis of heartbeat using standard camera in smartphone.
+- Maternal lineage - iDNA identity signature of mother, forming a basis data point upon creation of a child's identity.
+
+A user wishing to update, or verify their identity would need to authenticate themselves using a combination of these identityLocker data points, i.e. not every point will need to be collected.  Users could opt to not include data points.
+
+Data, raw and algorithmic outputs will be held on git repositories.  Algorithmic data outputs will be hashed and added to a public, permissionless blockchain (e.g., Ethereum), and will be used for the identity management system.
+
+Identity creation:
+Identities can be created, updated, authenticated either by the individual or on behalf of the individual (charity).  This will be aided by a freely available smartphone application.
+
+Project:
+iDNA is being run as an entirely open-source and not-for-profit project.  As such we are seeking volunteers who wish to contribute to in a variety of capacities.
+
+Skills needed:
+- Technical Development	
+App developers
+UX designers
+Blockchain developers
+Cloud data storage (Git repo)
+Cryptography expertise
+
+- Biometric
+	Experts in biometric data
+
+- Marketing
+	Social media marketing experts
+
+- Fundraising (for smartphones for charities)
+	Particularly within the NGO sector
